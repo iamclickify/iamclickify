@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td width="75%">
-<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/d32c4ed1-9f82-4413-8914-69082b526789" />
+  <img width="1200" height="800" alt="4ad4561dfe1c5cb0d5532d3aa887d8ae" src="https://github.com/user-attachments/assets/51090fd8-1903-44a2-aea1-08348ad9c217" />
 </tr>
 </table>
 
